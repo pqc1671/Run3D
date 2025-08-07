@@ -97,3 +97,5 @@ InitTestScene*.unity*
 
 # Auto-generated scenes by play mode tests
 /[Aa]ssets/[Ii]nit[Tt]est[Ss]cene*.unity*
+Assets/HorrorEnvironment_GhostTown/EXAMPLE_TheHill/LightmapSnapshot.asset
+Assets/HorrorEnvironment_GhostTown/Textures/Roofs/roof_B_N.psd
