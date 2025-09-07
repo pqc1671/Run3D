@@ -3,7 +3,13 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Key
+  - Torch
+  - Door
+  - Wall
+  - Stone
+  - Tree
   layers:
   - Default
   - TransparentFX
@@ -11,7 +17,7 @@ TagManager:
   - "m\u1EB7t \u0111\u1EA5t"
   - Water
   - UI
-  - 
+  - Item
   - 
   - 
   - 
